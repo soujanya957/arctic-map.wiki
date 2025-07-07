@@ -39,7 +39,7 @@ Arctic Map allows users to:
 
 
 2. **Set up your environment**:
-   [[Setup & Run Instructions](https://chatgpt.com/c/Setup-&-Run-Instructions)](./Setup-&-Run-Instructions)
+[Setup & Run Instructions](./Setup-&-Run-Instructions)
 
 3. **Run the app**:
 
