@@ -1,14 +1,14 @@
-## 🛠️ Setup & Run Instructions
+## Setup & Run Instructions
 
 Follow these steps to set up and run the Arctic Map project locally.
 
 ---
 
-### ✅ Prerequisites
+### Prerequisites
 
 Install the following tools:
 
-#### 🔹 Python (>=3.8) and pip
+#### Python (>=3.8) and pip
 
 **macOS:**
 
@@ -18,7 +18,7 @@ brew install python
 
 **Windows:**
 Download from [https://www.python.org/downloads](https://www.python.org/downloads)
-➡️ Check **"Add Python to PATH"** during installation.
+Check **"Add Python to PATH"** during installation.
 
 Verify installation:
 
@@ -29,7 +29,7 @@ pip --version
 
 ---
 
-#### 🔹 Node.js and npm
+#### Node.js and npm
 
 **macOS:**
 
@@ -49,7 +49,7 @@ npm --version
 
 ---
 
-#### 🔹 Tmux
+#### Tmux
 
 Used to run all services automatically in split panes.
 
@@ -76,7 +76,7 @@ tmux -V
 
 ---
 
-### 📦 First-Time Project Setup
+### First-Time Project Setup
 
 #### 1. Clone the repository
 
@@ -97,7 +97,7 @@ pip install -r requirements.txt
 mkdir -p zipped_shapefiles bundled_zips
 ```
 
-➡️ Ensure `cpad.sqlite` is present inside the `backend/` directory.
+Ensure `cpad.sqlite` is present inside the `backend/` directory.
 
 ---
 
@@ -118,7 +118,7 @@ Get a token at: [https://account.mapbox.com/access-tokens](https://account.mapbo
 
 ---
 
-### 🚀 Run the App
+### Run the App
 
 From the root `arctic-map/` directory:
 
@@ -135,7 +135,7 @@ This will:
 
 ---
 
-### 🧭 Useful tmux Tips
+### Useful tmux Tips
 
 * Detach from tmux: `Ctrl + b`, then `d`
 * Reattach later:
