@@ -57,11 +57,8 @@ Arctic Map allows users to:
 
 ## Wiki Pages
 
-* 🛠️ [[Setup & Run Instructions](https://chatgpt.com/c/Setup-&-Run-Instructions)](./Setup-&-Run-Instructions)
-* 🧩 [[Project Structure](https://chatgpt.com/c/Project-Structure)](./Project-Structure)
-* 🗺️ [[Generating Zipped Shapefiles](https://chatgpt.com/c/Generating-Zipped-Shapefiles)](./Generating-Zipped-Shapefiles) *(optional)*
-* 🐛 [[Troubleshooting](https://chatgpt.com/c/Troubleshooting)](./Troubleshooting) *(optional)*
-* 📌 [[Roadmap & Feature Ideas](https://chatgpt.com/c/Roadmap)](./Roadmap) *(optional)*
+* [Setup & Run Instructions](./Setup-&-Run-Instructions)
+* [Project Structure](./Project-Structure)
 
 ---
 
