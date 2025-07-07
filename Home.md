@@ -1,104 +1,84 @@
-Absolutely! Here's a clear and well-structured **Wiki Home Page** for your **Arctic Map** project. You can copy this directly into the "Home" page of your GitHub Wiki or any other documentation platform.
+# 🧭 Arctic Map
+
+**Arctic Map** is a web-based tool for exploring and downloading geospatial layers, combining a lightweight frontend with a powerful spatial data backend.
+
+This wiki contains everything you need to get started, understand the architecture, and contribute to the project.
 
 ---
 
-# 🧭 Arctic Map — Project Wiki
+## 📌 What is Arctic Map?
 
-Welcome to the **Arctic Map** project! This web-based tool allows users to explore and download geospatial layers using a clean, responsive interface powered by modern frontend and backend technologies.
+Arctic Map allows users to:
 
----
-
-## 🧩 Overview
-
-Arctic Map is designed to serve spatial data and zipped shapefiles interactively.
-It uses:
-
-* **Frontend**: React + Vite
-* **Backend**: FastAPI (2 services)
-* **Map Rendering**: Mapbox GL JS
-
-Users can:
-
-* View geospatial layers
-* Download zipped shapefiles
-* Interact with a dynamic map view
+- Interactively explore spatial datasets on a Mapbox-rendered interface
+- Download zipped shapefiles on demand
+- Integrate custom shapefiles using built-in Python scripts
 
 ---
 
-## 📁 Repository Structure
+## 🧱 Tech Stack
 
-```
-arctic-map/
-├── backend/              # FastAPI apps & geospatial data processing
-├── frontend/             # React-based client using Mapbox
-└── run_0.sh              # Tmux automation script to launch services
-```
-
-See: [[Project Structure](https://github.com/your-repo/wiki/Project-Structure)](https://github.com/your-repo/wiki/Project-Structure)
-
----
-
-## 🛠️ Setup Guide
-
-See the [[Setup & Run Instructions](https://github.com/your-repo/wiki/Setup-&-Run)](https://github.com/your-repo/wiki/Setup-&-Run) for a complete walkthrough including:
-
-* Installing prerequisites (Python, Node.js, Tmux)
-* Initial setup for backend and frontend
-* One-command start using `tmux` + `run_0.sh`
-* Mapbox token configuration
+| Layer     | Technology            |
+|-----------|------------------------|
+| Frontend  | React + Vite           |
+| Backend   | FastAPI (2 services)   |
+| Mapping   | Mapbox GL JS           |
+| Scripting | Python (zip utilities) |
+| Runner    | Tmux-based shell script|
 
 ---
 
-## 🗂️ Pages
+## 🛠️ Quick Start
 
-* 🔧 [[Setup & Run Instructions](https://github.com/your-repo/wiki/Setup-&-Run)](https://github.com/your-repo/wiki/Setup-&-Run)
-* 🧱 [[Project Structure](https://github.com/your-repo/wiki/Project-Structure)](https://github.com/your-repo/wiki/Project-Structure)
-* 🌍 [[Generating Zipped Shapefiles](https://github.com/your-repo/wiki/Generating-Zipped-Shapefiles)](https://github.com/your-repo/wiki/Generating-Zipped-Shapefiles)
-* 🐛 [[Troubleshooting](https://github.com/your-repo/wiki/Troubleshooting)](https://github.com/your-repo/wiki/Troubleshooting) *(optional)*
-* 📈 [[Feature Roadmap](https://github.com/your-repo/wiki/Roadmap)](https://github.com/your-repo/wiki/Roadmap) *(optional)*
+1. **Clone the repository**:
+   ```bash
+   git clone https://github.com/soujanya957/arctic-map.git
+   cd arctic-map
+````
 
----
+2. **Set up your environment**:
+   📖 [[Setup & Run Instructions](https://chatgpt.com/c/Setup-&-Run-Instructions)](./Setup-&-Run-Instructions)
 
-## 🔑 Mapbox Token
+3. **Run the app**:
 
-You’ll need a free public token to render the map. Get it at [https://account.mapbox.com/access-tokens](https://account.mapbox.com/access-tokens) and add it to:
+   ```bash
+   tmux
+   ./run_0.sh
+   ```
 
-```
-frontend/.env
+4. **Visit the frontend**:
+   [http://localhost:5173/](http://localhost:5173)
 
-VITE_MAPBOX_ACCESS_TOKEN=pk.your_mapbox_token_here
-```
-
----
-
-## 💡 Quick Start
-
-```bash
-# Clone
-git clone https://github.com/soujanya957/arctic-map.git
-cd arctic-map
-
-# First time setup? Follow the Setup page.
-
-# Run all services
-tmux
-./run_0.sh
-```
+✅ Make sure you have a valid [[Mapbox token](https://account.mapbox.com/access-tokens)](https://account.mapbox.com/access-tokens) saved in `frontend/.env`.
 
 ---
 
-## 📜 License
+## 📚 Wiki Pages
 
-MIT License — Free to use, modify, and distribute.
+* 🛠️ [[Setup & Run Instructions](https://chatgpt.com/c/Setup-&-Run-Instructions)](./Setup-&-Run-Instructions)
+* 🧩 [[Project Structure](https://chatgpt.com/c/Project-Structure)](./Project-Structure)
+* 🗺️ [[Generating Zipped Shapefiles](https://chatgpt.com/c/Generating-Zipped-Shapefiles)](./Generating-Zipped-Shapefiles) *(optional)*
+* 🐛 [[Troubleshooting](https://chatgpt.com/c/Troubleshooting)](./Troubleshooting) *(optional)*
+* 📌 [[Roadmap & Feature Ideas](https://chatgpt.com/c/Roadmap)](./Roadmap) *(optional)*
 
 ---
 
-## ✨ Contributing
+## 🧑‍💻 Contributing
 
-Want to contribute? Start with:
+Thinking of contributing? We welcome:
 
-1. Fork the repo
+* New features (e.g., map tools, UI enhancements)
+* Bug fixes and performance improvements
+* Documentation improvements
+
+Get started:
+
+1. Fork the repository
 2. Create a feature branch
-3. Submit a pull request with a clear description
+3. Submit a pull request with a clear description of your changes
 
-For large changes, open an issue first to discuss.
+---
+
+## 📄 License
+
+This project is licensed under the [[MIT License](https://opensource.org/licenses/MIT)](https://opensource.org/licenses/MIT).
