@@ -6,7 +6,7 @@ This wiki contains everything you need to get started, understand the architectu
 
 ---
 
-## 📌 What is Arctic Map?
+## What is Arctic Map?
 
 Arctic Map allows users to:
 
@@ -16,7 +16,7 @@ Arctic Map allows users to:
 
 ---
 
-## 🧱 Tech Stack
+## Tech Stack
 
 | Layer     | Technology            |
 |-----------|------------------------|
@@ -28,16 +28,18 @@ Arctic Map allows users to:
 
 ---
 
-## 🛠️ Quick Start
+## Quick Start
 
 1. **Clone the repository**:
+
    ```bash
    git clone https://github.com/soujanya957/arctic-map.git
    cd arctic-map
-````
+   ```
+
 
 2. **Set up your environment**:
-   📖 [[Setup & Run Instructions](https://chatgpt.com/c/Setup-&-Run-Instructions)](./Setup-&-Run-Instructions)
+   [[Setup & Run Instructions](https://chatgpt.com/c/Setup-&-Run-Instructions)](./Setup-&-Run-Instructions)
 
 3. **Run the app**:
 
@@ -53,7 +55,7 @@ Arctic Map allows users to:
 
 ---
 
-## 📚 Wiki Pages
+## Wiki Pages
 
 * 🛠️ [[Setup & Run Instructions](https://chatgpt.com/c/Setup-&-Run-Instructions)](./Setup-&-Run-Instructions)
 * 🧩 [[Project Structure](https://chatgpt.com/c/Project-Structure)](./Project-Structure)
@@ -63,7 +65,7 @@ Arctic Map allows users to:
 
 ---
 
-## 🧑‍💻 Contributing
+## Contributing
 
 Thinking of contributing? We welcome:
 
