@@ -138,18 +138,19 @@ This will:
 
 ### Useful tmux Tips
 
-* If you want to pause work and resume shortly after, detach from tmux: `Ctrl + b`, then `d`, which all your servers and processes running even if you close your terminal window or lose your SSH connection. 
+* If you want to pause work and resume shortly after, detach from tmux: 
+`Ctrl + b`, then `d`
+This means all your servers and processes will continue running even if you close your terminal window or lose your SSH connection. 
 
 * To connect back to the tmux session, reattach:
 
   ```bash
   tmux attach
   ```
-* If you are inside the tmux session and want to stop all processes and close the session:
-  
+* If you want to stop all processes and close the tmux session, first detach from the session: `Ctrl + b`, then `d`. 
+Next: 
   ```bash
-  Ctrl + b
-  kill-session
+  tmux kill-server
   ```
 ---
 
