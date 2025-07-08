@@ -51,7 +51,7 @@ npm --version
 
 #### Tmux
 
-Used to run all services automatically in split panes.
+Used to run all services automatically in split panes, neatly organizing different workflows into separate sections (like tabs, but within one window) and lets you easily switch between different tasks without stopping anything.
 
 **macOS:**
 
@@ -66,7 +66,7 @@ sudo apt install tmux
 ```
 
 **Windows:**
-Use [[Windows Subsystem for Linux (WSL)](https://learn.microsoft.com/en-us/windows/wsl/)](https://learn.microsoft.com/en-us/windows/wsl/) and follow Linux steps.
+Use [Windows Subsystem for Linux (WSL)](https://learn.microsoft.com/en-us/windows/wsl/) and follow Linux steps.
 
 Verify:
 
@@ -123,6 +123,7 @@ Get a token at: [https://account.mapbox.com/access-tokens](https://account.mapbo
 From the root `arctic-map/` directory:
 
 ```bash
+chmod +x ./run_0.sh
 tmux
 ./run_0.sh
 ```
@@ -137,13 +138,19 @@ This will:
 
 ### Useful tmux Tips
 
-* Detach from tmux: `Ctrl + b`, then `d`
-* Reattach later:
+* If you want to pause work and resume shortly after, detach from tmux: `Ctrl + b`, then `d`, which all your servers and processes running even if you close your terminal window or lose your SSH connection. 
+
+* To connect back to the tmux session, reattach:
 
   ```bash
   tmux attach
   ```
-
+* If you are inside the tmux session and want to stop all processes and close the session:
+  
+  ```bash
+  Ctrl + b
+  kill-session
+  ```
 ---
 
 ### 🗂️ (Optional) Generate Zipped Shapefiles
