@@ -99,6 +99,26 @@ mkdir -p zipped_shapefiles bundled_zips
 
 Ensure `cpad.sqlite` is present inside the `backend/` directory.
 
+#### 2a. Set up your custom Google Sheet for layer organization
+
+This app uses a Google Sheet to dynamically organize and fetch information about the available geospatial datasets for the sidebar (themes, subthemes, and dataset order). To enable this feature, you need to prepare your own Google Sheet to organize the information about your project's datasets by following the instructions [here](https://docs.google.com/spreadsheets/d/1CftOecfPTeTG8AY-Av2kF_yw-KW7C7B2-ZZ8N03ZqPY/edit?gid=991325591#gid=991325591).
+
+Make sure **your copy** of this Google Sheet is publicly accessible (set to **Anyone with the link can view.**).
+
+Look at the URL of your Google Sheet in your browser's address bar. It will follow this pattern:
+https://docs.google.com/spreadsheets/d/YOUR_SHEET_ID_HERE/edit#gid=YOUR_GID_HERE
+
+- `YOUR_SHEET_ID_HERE` is the `SHEET_ID`. Copy this long string of characters.
+
+- `YOUR_GID_HERE` is the `GID` (Grid ID) for the specific tab/worksheet you want to use. Copy this number.
+
+Create a `.env` file in the `backend/` directory with these two IDs:
+
+```env
+GOOGLE_SHEET_ID=your_actual_sheet_id_goes_here
+GOOGLE_SHEET_GID=your_actual_gid_goes_here
+```
+
 ---
 
 #### 3. Frontend setup
@@ -108,7 +128,7 @@ cd ../frontend
 npm install
 ```
 
-Create a `.env` file in `frontend/` with your Mapbox token:
+Create a `.env` file in the `frontend/` directory with your Mapbox token:
 
 ```
 VITE_MAPBOX_ACCESS_TOKEN=pk.your_mapbox_token_here
