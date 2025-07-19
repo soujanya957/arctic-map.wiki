@@ -11,10 +11,12 @@ This page provides an overview of the directory and file organization for the **
 
 arctic-map/
 ├── backend/
+│   ├── .env
 │   ├── batch\_downloads.py
 │   ├── bundled\_zips/
 │   ├── cpad.sqlite
 │   ├── main.py
+│   ├── metadata.html
 │   ├── requirements.txt
 │   ├── venv/
 │   ├── zip\_downloads.py
@@ -41,6 +43,9 @@ arctic-map/
 
 ### Backend (`backend/`)
 
+- **.env**  
+  Environment variables file, including the Mapbox access token, Google Sheet ID and GID used for organizing the shapefiles.
+
 - **main.py**  
   Main FastAPI server serving spatial data (port 8000).
 
@@ -58,6 +63,9 @@ arctic-map/
 
 - **zipped_shapefiles/**  
   Directory where zipped shapefiles are stored.
+
+- **metadata.html/**  
+  Metadata information for each of the shapefiles.
 
 - **bundled_zips/**  
   Directory for bundled zip files.
