@@ -119,6 +119,22 @@ GOOGLE_SHEET_ID=your_actual_sheet_id_goes_here
 GOOGLE_SHEET_GID=your_actual_gid_goes_here
 ```
 
+#### 2b. Add your datasets' information (metadata)
+
+To make sure others can understand your datasets when they use this app, you'll need to provide metadata for them.
+
+This app requires your dataset's information to be in a specific format: a web page file, AKA an HTML file.
+
+If you already have your dataset's information written down in a Google Doc or another word processor like Microsoft Word, you'll need to save or convert that document into this web page (HTML) format.
+
+- From Google Docs: `File > Download > Web Page (.html, zipped)`
+
+- From Microsoft Word: `"Save As" option > select "Web Page" or "HTML Document"` as the file type
+
+- Rename this downloaded file as `metadata.html`.
+
+- Open your computer's file browser (Finder on macOS or File Explorer on Windows) and **drag and drop the `metadata.html` file into the `backend/` folder**.
+
 ---
 
 #### 3. Frontend setup
