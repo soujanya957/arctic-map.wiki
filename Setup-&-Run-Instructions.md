@@ -89,7 +89,7 @@ cd arctic-map
 
 #### 2. Backend setup
 
-```bash
+```bash---
 cd backend
 python3 -m venv venv
 source venv/bin/activate   # On Windows: venv\Scripts\activate
@@ -99,12 +99,11 @@ mkdir -p zipped_shapefiles bundled_zips
 
 Ensure `cpad.sqlite` is present inside the `backend/` directory.
 
+---
 
 #### 2a. Set up your custom Google Sheet for layer organization
 
 This app uses a Google Sheet to dynamically organize and fetch information about the available geospatial datasets for the sidebar (themes, subthemes, and dataset order). To enable this feature, you need to prepare your own Google Sheet to organize the information about your project's datasets by following the instructions [here](https://docs.google.com/spreadsheets/d/1CftOecfPTeTG8AY-Av2kF_yw-KW7C7B2-ZZ8N03ZqPY/edit?gid=991325591#gid=991325591).
-
-Make sure **your copy** of this Google Sheet is publicly accessible (set to **Anyone with the link can view.**).
 
 Look at the URL of your Google Sheet in your browser's address bar. It will follow this pattern:
 https://docs.google.com/spreadsheets/d/YOUR_SHEET_ID_HERE/edit#gid=YOUR_GID_HERE
@@ -120,22 +119,30 @@ GOOGLE_SHEET_ID=your_actual_sheet_id_goes_here
 GOOGLE_SHEET_GID=your_actual_gid_goes_here
 ```
 
+---
 
 #### 2b. Add your datasets' information (metadata)
 
-To make sure others can understand your datasets when they use this app, you'll need to provide metadata for them.
+To make sure others can understand your datasets when they use this app, you'll need to provide metadata for them. This app requires your datasets' information to be in a web page file, AKA an HTML file.
 
-This app requires your dataset's information to be in a specific format: a web page file, AKA an HTML file.
+<details>
+<summary><strong>Crucial Formatting for Your Metadata HTML</strong></summary>
+Each dataset's information in your metadata HTML file must <strong>begin</strong> with a clear title line, formatted <strong>exactly</strong> like this:
 
-If you already have your dataset's information written down in a Google Doc or another word processor like Microsoft Word, you'll need to save or convert that document into this web page (HTML) format.
+`Title: Your Dataset Name`
 
-- From Google Docs: `File > Download > Web Page (.html, zipped)`
+The `Your Dataset Name` part should be the exact name that matches the corresponding shapefile layer in the project's database.
+</details>
 
-- From Microsoft Word: `"Save As" option > select "Web Page" or "HTML Document"` as the file type
+If you have your datasets' metadata written in a word processor (e.g., Google Docs, Microsoft Word), you'll need to save or convert that document into this web page (HTML) format. 
 
-- Rename this downloaded file as `metadata.html`.
+* Google Docs: `File > Download > Web Page (.html, zipped)`
 
-- Open your computer's file browser (Finder on macOS or File Explorer on Windows) and **drag and drop the `metadata.html` file into the `backend/` folder**.
+* Microsoft Word: `"Save As" option > select "Web Page" or "HTML Document"` as the file type
+
+* Rename this downloaded HTML file to `metadata.html`.
+
+* Open your computer's file browser (Finder on macOS or File Explorer on Windows) and **drag and drop the `metadata.html` file into the `backend/` folder**.
 
 ---
 
