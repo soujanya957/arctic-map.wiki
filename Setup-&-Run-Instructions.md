@@ -99,6 +99,7 @@ mkdir -p zipped_shapefiles bundled_zips
 
 Ensure `cpad.sqlite` is present inside the `backend/` directory.
 
+
 #### 2a. Set up your custom Google Sheet for layer organization
 
 This app uses a Google Sheet to dynamically organize and fetch information about the available geospatial datasets for the sidebar (themes, subthemes, and dataset order). To enable this feature, you need to prepare your own Google Sheet to organize the information about your project's datasets by following the instructions [here](https://docs.google.com/spreadsheets/d/1CftOecfPTeTG8AY-Av2kF_yw-KW7C7B2-ZZ8N03ZqPY/edit?gid=991325591#gid=991325591).
@@ -118,6 +119,7 @@ Create a `.env` file in the `backend/` directory with these two IDs:
 GOOGLE_SHEET_ID=your_actual_sheet_id_goes_here
 GOOGLE_SHEET_GID=your_actual_gid_goes_here
 ```
+
 
 #### 2b. Add your datasets' information (metadata)
 
