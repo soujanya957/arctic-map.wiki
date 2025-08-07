@@ -10,9 +10,12 @@ This wiki contains everything you need to get started, understand the architectu
 
 Arctic Map allows users to:
 
-- Interactively explore spatial datasets on a Mapbox-rendered interface
-- Download zipped shapefiles on demand
-- Integrate custom shapefiles using built-in Python scripts
+- Interactively explore spatial datasets directly on a Mapbox-rendered interface
+- Download data as either a zipped shapefile for a layer's entire dataset, or a custom GeoJSON file for a specific defined area or query
+- Read detailed feature information in pop-up windows
+- Zoom into specific locations through search bar functionality
+- Create thematic maps that color-code regions based on a specific attribute
+- Access metadata about any dataset
 
 ---
 
